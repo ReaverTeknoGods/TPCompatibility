@@ -51345,5 +51345,5837 @@
     "FeaturesNotEmulated": [],
     "OverallStatus": 0,
     "DevOnly": false
+  },
+  {
+    "Id": "appoooh_appoooh",
+    "Name": "Appoooh",
+    "Hardware": "TeknoAppoooh",
+    "Description": "Released on TeknoAppoooh in 1984.",
+    "IconUrl": "",
+    "Genre": "",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select appoooh.zip for Appoooh."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "appoooh_robowres",
+    "Name": "Robo Wres 2001",
+    "Hardware": "TeknoAppoooh",
+    "Description": "Released on TeknoAppoooh in 1986.",
+    "IconUrl": "",
+    "Genre": "",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select robowres.zip for Robo Wres 2001."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "appoooh_robowresb",
+    "Name": "Robo Wres 2001 (bootleg)",
+    "Hardware": "TeknoAppoooh",
+    "Description": "Released on TeknoAppoooh in 1986.",
+    "IconUrl": "",
+    "Genre": "",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select robowres.zip for Robo Wres 2001 (bootleg)."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "BurningStriker",
+    "Name": "Burning Striker",
+    "Hardware": "Eolith PC Based",
+    "Description": "Released on Eolith PC Based in 2003.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Use the ewcs.exe from the virtual CD, not the C:\\vault launcher with the same name."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_a51mxr3k",
+    "Name": "Area 51 / Maximum Force Duo (R3000, 2/10/98)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1998.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select area51mx.zip (a merged set, or a split set with a51mxr3k.zip in the same folder) as the game file and area51mx.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_a51mxr3ka",
+    "Name": "Area 51 / Maximum Force Duo (R3000, 2/02/98)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1998.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select area51mx.zip (a merged set, or a split set with a51mxr3ka.zip in the same folder) as the game file and area51mx.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_area51",
+    "Name": "Area 51",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select area51.zip as the game file and area51.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_area51a",
+    "Name": "Area 51 (Atari Games license, Oct 25, 1995)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1995.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select area51.zip (a merged set, or a split set with area51a.zip in the same folder) as the game file and area51.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_area51mx",
+    "Name": "Area 51 / Maximum Force Duo",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1998.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select area51mx.zip as the game file and area51mx.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_area51t",
+    "Name": "Area 51 (Time Warner license, Oct 17, 1996)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1995.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select area51.zip (a merged set, or a split set with area51t.zip in the same folder) as the game file and area51t.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_area51ta",
+    "Name": "Area 51 (Time Warner license, Nov 27, 1995)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1995.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select area51.zip (a merged set, or a split set with area51ta.zip in the same folder) as the game file and area51t.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_fishfren",
+    "Name": "Fishin' Frenzy",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set required. Select fishfren.zip as the game file. This game has no CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_freezeat",
+    "Name": "Freeze (Atari)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Puzzle",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set required. Select freezeat.zip as the game file. This game has no CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_freezeat2",
+    "Name": "Freeze (Atari) (prototype, 96/10/18)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Puzzle",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set required. Select freezeat.zip (a merged set, or a split set with freezeat2.zip in the same folder) as the game file. This game has no CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_freezeat3",
+    "Name": "Freeze (Atari) (prototype, 96/10/07)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Puzzle",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set required. Select freezeat.zip (a merged set, or a split set with freezeat3.zip in the same folder) as the game file. This game has no CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_freezeat4",
+    "Name": "Freeze (Atari) (prototype, 96/10/03)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Puzzle",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set required. Select freezeat.zip (a merged set, or a split set with freezeat4.zip in the same folder) as the game file. This game has no CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_freezeat5",
+    "Name": "Freeze (Atari) (prototype, 96/09/20, AMOA-96)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Puzzle",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set required. Select freezeat.zip (a merged set, or a split set with freezeat5.zip in the same folder) as the game file. This game has no CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_freezeat6",
+    "Name": "Freeze (Atari) (prototype, 96/09/07, Jamma-96)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Puzzle",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set required. Select freezeat.zip (a merged set, or a split set with freezeat6.zip in the same folder) as the game file. This game has no CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_freezeatjp",
+    "Name": "Freeze (Atari) (prototype, Japanese voice, 96/10/25)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Puzzle",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set required. Select freezeat.zip (a merged set, or a split set with freezeatjp.zip in the same folder) as the game file. This game has no CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_maxf_102",
+    "Name": "Maximum Force v1.02",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select maxforce.zip (a merged set, or a split set with maxf_102.zip in the same folder) as the game file and maxforce.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_maxf_ng",
+    "Name": "Maximum Force (No Gore version)",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select maxforce.zip (a merged set, or a split set with maxf_ng.zip in the same folder) as the game file and maxforce.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_maxforce",
+    "Name": "Maximum Force",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select maxforce.zip as the game file and maxforce.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "cojag_vcircle",
+    "Name": "Vicious Circle",
+    "Hardware": "Atari CoJag",
+    "Description": "Released on Atari CoJag in 1996.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set and CHD required. Select vcircle.zip as the game file and vcircle.chd as the Game CHD."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "drmicro",
+    "Name": "Dr. Micro",
+    "Hardware": "Sanritsu",
+    "Description": "Released on Sanritsu in 1983.",
+    "IconUrl": "",
+    "Genre": "Platform",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select drmicro.zip. Upright play shares P1 controls. Each TPOnline player uses their own P1 bindings on their turn."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "EXVS2IB",
+    "Name": "Mobile Suit Gundam: Extreme Versus 2 InfiniteBoost",
+    "Hardware": "Namco BNA1",
+    "Description": "Released on Namco BNA1 in 2025.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/EXVS2IB.png",
+    "Genre": "Action",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Graphical glitches"
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "EXVS2OB",
+    "Name": "Mobile Suit Gundam: Extreme Versus 2 OverBoost",
+    "Hardware": "Namco BNA1",
+    "Description": "Released on Namco BNA1 in 2023.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/EXVS2OB.png",
+    "Genre": "Action",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Graphical glitches"
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "g3d_footbpow",
+    "Name": "Football Power",
+    "Hardware": "Gaelco 3D",
+    "Description": "Released on Gaelco 3D in 1999.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM sets required. Select footbpow.zip as the game file and keep tms320c31.zip in the same folder. Online rooms seat two players at one cabinet."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "g3d_radikalb",
+    "Name": "Radikal Bikers",
+    "Hardware": "Gaelco 3D",
+    "Description": "Released on Gaelco 3D in 1998.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM sets required. Select radikalb.zip as the game file and keep tms320c31.zip in the same folder. Online rooms link two cabinets."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "g3d_speedup",
+    "Name": "Speed Up",
+    "Hardware": "Gaelco 3D",
+    "Description": "Released on Gaelco 3D in 1996.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM sets required. Select speedup.zip as the game file and keep tms320c31.zip in the same folder. Online rooms link two to four cabinets."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "g3d_surfplnt",
+    "Name": "Surf Planet",
+    "Hardware": "Gaelco 3D",
+    "Description": "Released on Gaelco 3D in 1997.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM sets required. Select surfplnt.zip as the game file and keep tms320c31.zip in the same folder. Online rooms link two cabinets."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeeLive2021",
+    "Name": "Golden Tee Live 2021",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2021.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeeLive2021.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Using ITNet will disable outfit overwrites, use the GTonTP app instead."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeeLive2022",
+    "Name": "Golden Tee Live 2022",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2022.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeeLive2022.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Using ITNet will disable outfit overwrites, use the GTonTP app instead."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeeLive2023",
+    "Name": "Golden Tee Live 2023-2024",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2023.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeeLive2023.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Using ITNet will disable outfit overwrites, use the GTonTP app instead."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeeLive2025",
+    "Name": "Golden Tee Live 2025",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2025.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeeLive2025.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Using ITNet will disable outfit overwrites, use the GTonTP app instead."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeeLive2026",
+    "Name": "Golden Tee Live 2026",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2026.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeeLive2026.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Using ITNet will disable outfit overwrites, use the GTonTP app instead."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeePGATour2021",
+    "Name": "Golden Tee PGA Tour 2021",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2021.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeePGATour2021.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "The Touchscreen setting shows the cabinet's touchscreen as an overlay (Show/Hide Touchscreen input or F4, the mouse touches it). Players check in with the Card ID on the NFC reader: choose NFC on the check-in page of the online games and press Insert/Swipe Card. NFC payments are declined. Using ITNet disables the offline equipment settings."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeePGATour2022",
+    "Name": "Golden Tee PGA Tour 2022",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2022.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeePGATour2022.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "The Touchscreen setting shows the cabinet's touchscreen as an overlay (Show/Hide Touchscreen input or F4, the mouse touches it). Players check in with the Card ID on the NFC reader: choose NFC on the check-in page of the online games and press Insert/Swipe Card. NFC payments are declined. Using ITNet disables the offline equipment settings."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeePGATour2023",
+    "Name": "Golden Tee PGA Tour 2023-2024",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2023.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeePGATour2023.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "The Touchscreen setting shows the cabinet's touchscreen as an overlay (Show/Hide Touchscreen input or F4, the mouse touches it). Players check in with the Card ID on the NFC reader: choose NFC on the check-in page of the online games and press Insert/Swipe Card. NFC payments are declined. Using ITNet disables the offline equipment settings."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeePGATour2025",
+    "Name": "Golden Tee PGA Tour 2025",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2025.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeePGATour2025.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "The Touchscreen setting shows the cabinet's touchscreen as an overlay (Show/Hide Touchscreen input or F4, the mouse touches it). Players check in with the Card ID on the NFC reader: choose NFC on the check-in page of the online games and press Insert/Swipe Card. NFC payments are declined. Using ITNet disables the offline equipment settings."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GoldenTeePGATour2026",
+    "Name": "Golden Tee PGA Tour 2026",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2026.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GoldenTeePGATour2026.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "The Touchscreen setting shows the cabinet's touchscreen as an overlay (Show/Hide Touchscreen input or F4, the mouse touches it). Players check in with the Card ID on the NFC reader: choose NFC on the check-in page of the online games and press Insert/Swipe Card. NFC payments are declined. Using ITNet disables the offline equipment settings."
+      },
+      {
+        "Question": "AMD GPU Issues",
+        "Answer": "Select AMD Fix in settings to be able to play. "
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "gre_rollext",
+    "Name": "ROLLing eX.tre.me",
+    "Hardware": "Gaelco ROLLing eX.tre.me",
+    "Description": "Released on Gaelco ROLLing eX.tre.me in 1999.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM set required. Select rollext.zip as the game file. Online rooms link two cabinets."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "GundamUC",
+    "Name": "Mobile Suit Gundam U.C. Card Builder",
+    "Hardware": "Namco ES3",
+    "Description": "Released on Namco ES3 in 2016.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/GundamUC.png",
+    "Genre": "Strategy",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "IgsSpeedDriver",
+    "Name": "Speed Driver",
+    "Hardware": "IGS PC-Based",
+    "Description": "Released on IGS PC-Based in 2003.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/IgsSpeedDriver.png",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "IgsSpeedDriver2",
+    "Name": "Speed Driver 2: Overtake",
+    "Hardware": "IGS PC-Based",
+    "Description": "Released on IGS PC-Based in 2008.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/IgsSpeedDriver2.png",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "IgsSpeedDriver3",
+    "Name": "Speed Driver 3: Crash Hour",
+    "Hardware": "IGS PC-Based",
+    "Description": "Released on IGS PC-Based in 2010.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/IgsSpeedDriver3.png",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "IgsSpeedRider",
+    "Name": "Speed Rider",
+    "Hardware": "IGS PC-Based",
+    "Description": "Released on IGS PC-Based in 2009.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/IgsSpeedRider.png",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "IgsSpeedRider2",
+    "Name": "Speed Rider 2",
+    "Hardware": "IGS PC-Based",
+    "Description": "Released on IGS PC-Based in 2011.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/IgsSpeedRider2.png",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "ITArcadeCollection",
+    "Name": "Incredible Technologies Arcade Collection",
+    "Hardware": "IT Nighthawk",
+    "Description": "Released on IT Nighthawk in 2021.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/ITArcadeCollection.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Power Putt Golf, Silver Strike Bowling and Target Toss Pro (Lawn Darts, Bags) in one collection."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "jnero",
+    "Name": "Johnny Nero Action Hero",
+    "Hardware": "ICE / Play Mechanix VP101",
+    "Description": "Released on ICE / Play Mechanix VP101 in 2004.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/jnero.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM (jnero.zip) and CHD (jn010108.chd) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "KemonoFriends3",
+    "Name": "Kemono Friends 3: Planet Tours",
+    "Hardware": "SEGA Nu",
+    "Description": "Released on SEGA Nu in 2019.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/KemonoFriends3.png",
+    "Genre": "Action",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "The screen is a touch screen: use the mouse. Printed cards are saved in TeknoParrot\\cards beside Parade.exe, one picture per card with its QR code kept in it. Card Menu Key (F2) shows them: click one to scan it."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "Minecraft",
+    "Name": "Minecraft Dungeons Arcade",
+    "Hardware": "Raw Thrills Linux PC Based",
+    "Description": "Released on Raw Thrills Linux PC Based in 2021.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/Minecraft.png",
+    "Genre": "Action",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "pnet_plygonet",
+    "Name": "Polygonet Commanders",
+    "Hardware": "Konami PolygoNet",
+    "Description": "Released on Konami PolygoNet in 1993.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied merged MAME 0.289 ROM set required. Select plygonet.zip as the game file. Online rooms link two to four cabinets, one player each."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "pnet_polynetw",
+    "Name": "Poly-Net Warriors",
+    "Hardware": "Konami PolygoNet",
+    "Description": "Released on Konami PolygoNet in 1993.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied merged MAME 0.289 ROM set required. Select polynetw.zip as the game file. Online rooms link two to four cabinets, one player each."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "PolarWars",
+    "Name": "Polar Wars",
+    "Hardware": "PC-Based",
+    "Description": "Released on PC-Based in 2019.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_daraku",
+    "Name": "Daraku Tenshi - The Fallen Angels",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select daraku.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_dragnblz",
+    "Name": "Dragon Blaze",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 2000.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dragnblz.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_gnbarich",
+    "Name": "Gunbarich",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 2001.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select gnbarich.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_gunbird2",
+    "Name": "Gunbird 2",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select gunbird2.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_hgkairak",
+    "Name": "Taisen Hot Gimmick Kairakuten",
+    "Hardware": "Psikyo PS4",
+    "Description": "Released on Psikyo PS4 in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hgkairak.zip. The cabinet has two monitors; both are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_hotdebut",
+    "Name": "Quiz de Idol! Hot Debut",
+    "Hardware": "Psikyo PS4",
+    "Description": "Released on Psikyo PS4 in 2000.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hotdebut.zip. The cabinet has two monitors; both are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_hotgm4ev",
+    "Name": "Taisen Hot Gimmick 4 Ever",
+    "Hardware": "Psikyo PS4",
+    "Description": "Released on Psikyo PS4 in 2000.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hotgm4ev.zip. The cabinet has two monitors; both are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_hotgmck",
+    "Name": "Taisen Hot Gimmick",
+    "Hardware": "Psikyo PS4",
+    "Description": "Released on Psikyo PS4 in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hotgmck.zip. The cabinet has two monitors; both are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_hotgmck3",
+    "Name": "Taisen Hot Gimmick 3 Digital Surfing",
+    "Hardware": "Psikyo PS4",
+    "Description": "Released on Psikyo PS4 in 1999.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hotgmck3.zip. The cabinet has two monitors; both are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_hotgmcki",
+    "Name": "Mahjong Hot Gimmick Integral",
+    "Hardware": "Psikyo PS4",
+    "Description": "Released on Psikyo PS4 in 2001.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hotgmcki.zip. The cabinet has two monitors; both are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_loderndf",
+    "Name": "Lode Runner - The Dig Fight",
+    "Hardware": "Psikyo PS4",
+    "Description": "Released on Psikyo PS4 in 2000.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select loderndf.zip. The cabinet has two monitors; both are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_mjgtaste",
+    "Name": "Mahjong G-Taste",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 2002.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select mjgtaste.zip. One player. The Controller setting must match the game's own Test Menu controller setting."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_s1945ii",
+    "Name": "Strikers 1945 II",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select s1945ii.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_s1945iii",
+    "Name": "Strikers 1945 III / Strikers 1999",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 1999.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select s1945iii.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_sbomber",
+    "Name": "Space Bomber",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sbomber.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_soldivid",
+    "Name": "Sol Divide: Sword Of Darkness",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select soldivid.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "psikyo_tgm2",
+    "Name": "Tetris: The Absolute - The Grand Master 2",
+    "Hardware": "Psikyo SH2",
+    "Description": "Released on Psikyo SH2 in 2000.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select tgm2.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "rascot2",
+    "Name": "Royal Ascot II",
+    "Hardware": "SEGA Model 2",
+    "Description": "Released on SEGA Model 2 in 1997.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/rascot2.png",
+    "Genre": "Action",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "rhnation",
+    "Name": "Rhythm Nation",
+    "Hardware": "ICE / Play Mechanix VP50",
+    "Description": "Released on ICE / Play Mechanix VP50 in 2003.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/rhnation.png",
+    "Genre": "Rhythm",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM (rhnation.zip) and CHD (rhn010104.chd) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "specfrce",
+    "Name": "Special Forces Elite Training (v01.02.00)",
+    "Hardware": "ICE / Play Mechanix VP101",
+    "Description": "Released on ICE / Play Mechanix VP101 in 2002.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/specfrce.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM (specfrce.zip, the parent set holds the boot ROM) and CHD (sf010200.chd) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "specfrceo",
+    "Name": "Special Forces Elite Training (v01.01.01)",
+    "Hardware": "ICE / Play Mechanix VP101",
+    "Description": "Released on ICE / Play Mechanix VP101 in 2002.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/specfrceo.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM (specfrce.zip, the parent set holds the boot ROM) and CHD (sf010101.chd) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_astrass",
+    "Name": "Astra SuperStars",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select astrass.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_bakubaku",
+    "Name": "Baku Baku Animal",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select bakubaku.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_batmanfr",
+    "Name": "Batman Forever",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select batmanfr.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. MAME names the joystick buttons 1-3 Jump/Punch/Kick; they are TeknoParrot Button 2-4 here."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_colmns97",
+    "Name": "Columns '97",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select colmns97.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_cotton2",
+    "Name": "Cotton 2",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select cotton2.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_cottonbm",
+    "Name": "Cotton Boomerang",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select cottonbm.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_critcrsh",
+    "Name": "Critter Crusher",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select critcrsh.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The mouse in the TeknoSTV window aims the hammer; P1 Start or Hammer Hit strikes."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_danchih",
+    "Name": "Danchi de Hanafuda",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1999.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select danchih.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. Joystick wiring qualified in TeknoSTV; MAME documents a mahjong panel."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_danchiq",
+    "Name": "Danchi de Quiz Okusan Yontaku Desuyo!",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 2000.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select danchiq.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_decathlt",
+    "Name": "Decathlete",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select decathlt.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_decathlto",
+    "Name": "Decathlete (JUET 960424 V1.000)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select decathlto.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add decathlt.zip to the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_diehard",
+    "Name": "Die Hard Arcade",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select diehard.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_dnmtdeka",
+    "Name": "Dynamite Deka (J 960515 V1.000)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dnmtdeka.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add diehard.zip to the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_ejihon",
+    "Name": "Ejihon Tantei Jimusyo",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select ejihon.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_elandore",
+    "Name": "Touryuu Densetsu Elan-Doree / Elan Doree - Legend of Dragoon",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select elandore.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_ffreveng",
+    "Name": "Final Fight Revenge / Final Revenge",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1999.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select ffreveng.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_ffrevng10",
+    "Name": "Final Fight Revenge / Final Revenge (JUET 990714 V1.000)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1999.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select ffrevng10.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add ffreveng.zip to the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_fhboxers_link",
+    "Name": "Funky Head Boxers (Native Link)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select fhboxers.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. Native cabinet link for two PCs: each player uses P1 controls on their own cabinet. Start a game on one cabinet, then insert a coin and press Start on the other to challenge. Link settings are automatic."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_fhboxers",
+    "Name": "Funky Head Boxers",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select fhboxers.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_findlove",
+    "Name": "Find Love",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select findlove.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_finlarch",
+    "Name": "Final Arch (J 950714 V1.001)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select finlarch.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add smleague.zip to the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_gaxeduel",
+    "Name": "Golden Axe - The Duel",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1994.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select gaxeduel.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_grdforce",
+    "Name": "Guardian Force",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select grdforce.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_groovef",
+    "Name": "Groove on Fight - Gouketsuji Ichizoku 3",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select groovef.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_hanagumi",
+    "Name": "Hanagumi Taisen Columns - Sakura Wars",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hanagumi.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_introdon",
+    "Name": "Karaoke Quiz Intro Don Don!",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select introdon.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_kiwames",
+    "Name": "Pro Mahjong Kiwame S",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select kiwames.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. Joystick wiring qualified in TeknoSTV; MAME documents a mahjong panel."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_magzun",
+    "Name": "Magical Zunou Power",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select magzun.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_maruchan",
+    "Name": "Maru-Chan de Goo!",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select maruchan.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_mausuke",
+    "Name": "Mausuke no Ojama the World",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select mausuke.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_micrombc",
+    "Name": "Microman Battle Charge",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1999.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select micrombc.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. MAME documents a medal-style panel (power, magnet sensor); standard joystick wiring here."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_myfairld",
+    "Name": "Virtual Mahjong 2 - My Fair Lady",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select myfairld.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. Joystick wiring qualified in TeknoSTV; there is no Micronet panel."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_nclubdis",
+    "Name": "Name Club Disney",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select nclubdis.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The camera and printer are not emulated."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_nclubv3",
+    "Name": "Name Club Ver.3",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select nclubv3.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The camera and printer are not emulated."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_othellos",
+    "Name": "Othello Shiyouyo",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select othellos.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_patocar",
+    "Name": "Hashire Patrol Car",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan).",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select patocar.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The trackball/steering and the payout hopper are not implemented."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_pblbeach",
+    "Name": "Pebble Beach - The Great Shot",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select pblbeach.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_pclub2",
+    "Name": "Print Club 2",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select pclub2.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The camera and printer are not emulated."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_pclub2v3",
+    "Name": "Print Club 2 Vol. 3 (U 990310 V1.000)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1999.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select pclub2v3.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add pclub2.zip to the same folder. The camera and printer are not emulated."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_pclubpok",
+    "Name": "Print Club Pokemon B",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1999.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select pclubpok.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The camera and printer are not emulated."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_prikura",
+    "Name": "Princess Clara Daisakusen",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select prikura.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_puyosun",
+    "Name": "Puyo Puyo Sun",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select puyosun.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_rsgun",
+    "Name": "Radiant Silvergun",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select rsgun.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_sandor",
+    "Name": "Puzzle & Action: Sando-R",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sandor.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_sanjeon",
+    "Name": "DaeJeon! SanJeon SuJeon (AJTUE 990412 V1.000)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1999.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sanjeon.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add sasissu.zip to the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_sasissu",
+    "Name": "Taisen Tanto-R Sashissu!!",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sasissu.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_seabass",
+    "Name": "Sea Bass Fishing",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select seabass.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_shanhigw",
+    "Name": "Shanghai - The Great Wall / Shanghai Triple Threat",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select shanhigw.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_shienryu",
+    "Name": "Shienryu",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select shienryu.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_skychal",
+    "Name": "Sky Challenger",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan).",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select skychal.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The trackball and the payout hopper are not implemented."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_smleague",
+    "Name": "Super Major League",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select smleague.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_sokyugrt",
+    "Name": "Soukyugurentai / Terra Diver",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sokyugrt.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_sss",
+    "Name": "Steep Slope Sliders",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sss.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_stress",
+    "Name": "Stress Busters",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select stress.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_suikoenb",
+    "Name": "Suikoenbu / Outlaws of the Lost Dynasty",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select suikoenb.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_supgoal",
+    "Name": "Nerae! Super Goal",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan).",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select supgoal.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The trackball and the payout hopper are not implemented."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_tatacot",
+    "Name": "Tatacot",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select tatacot.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add critcrsh.zip to the same folder. The mouse in the TeknoSTV window aims the hammer; P1 Start or Hammer Hit strikes."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_techbowl",
+    "Name": "Technical Bowling",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select techbowl.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. The trackball and the payout hopper are not implemented."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_thunt",
+    "Name": "Puzzle & Action: Treasure Hunt (JUET 970901 V2.00E)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select thunt.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add sandor.zip to the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_thuntk",
+    "Name": "Puzzle & Action: BoMulEul Chajara (JUET 970125 V2.00K)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select thuntk.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add sandor.zip to the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_twcup98",
+    "Name": "Tecmo World Cup '98",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select twcup98.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_twsoc98",
+    "Name": "Tecmo World Soccer '98",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1998.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select twsoc98.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add twcup98.zip to the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_vfkids",
+    "Name": "Virtua Fighter Kids",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select vfkids.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_vfremix",
+    "Name": "Virtua Fighter Remix",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select vfremix.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_vmahjong",
+    "Name": "Virtual Mahjong",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select vmahjong.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_wasafari",
+    "Name": "Waku Waku Safari",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan).",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select wasafari.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. MAME documents a winch control; standard joystick wiring here."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_winterht",
+    "Name": "Winter Heat",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select winterht.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_znpwfv",
+    "Name": "Zen Nippon Pro-Wrestling Featuring Virtua",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select znpwfv.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "stv_znpwfvt",
+    "Name": "All Japan Pro-Wrestling Featuring Virtua (Taiwan)",
+    "Hardware": "Sega ST-V (Titan)",
+    "Description": "Released on Sega ST-V (Titan) in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select znpwfvt.zip; stvbios.zip must be in the same folder unless BIOS ZIP is set. If ROM files are missing, also add znpwfv.zip to the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "SuperDragonBallHeroes",
+    "Name": "Super Dragon Ball Heroes",
+    "Hardware": "Namco ES2",
+    "Description": "Released on Namco ES2 in 2020.",
+    "IconUrl": "",
+    "Genre": "Card",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "CN ROM 2.02. Keep the dump layout (app, maintenancemode, tel) and put the TeknoParrot folder (Cards, English) next to app. Card screen: MultiDisplay=1; a touch screen acting as a mouse (or a mouse) works on it directly."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "Swarm",
+    "Name": "The Swarm",
+    "Hardware": "Global VR PC Based",
+    "Description": "Released on Global VR PC Based in 2013.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Keep the dump layout; Needed vcredist 2005 & 2008 (x86) and .NET Framework 3.5 installed"
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_aquajack",
+    "Name": "Aqua Jack",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1990.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select aquajack.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_bshark",
+    "Name": "Battle Shark",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1989.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select bshark.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_cbombers",
+    "Name": "Chase Bombers",
+    "Hardware": "Taito Under Fire",
+    "Description": "Released on Taito Under Fire in 1994.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select cbombers.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_chasehq",
+    "Name": "Chase H.Q.",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1988.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select chasehq.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_contcirc",
+    "Name": "Continental Circus",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1987.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select contcirc.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_darius",
+    "Name": "Darius",
+    "Hardware": "Taito Darius",
+    "Description": "Released on Taito Darius in 1986.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select darius.zip. The cabinet has 3 monitors; they are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_darius2",
+    "Name": "Darius II / Sagaia",
+    "Hardware": "Taito Triple Screen",
+    "Description": "Released on Taito Triple Screen in 1989.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select darius2.zip. The cabinet has 3 monitors; they are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_dblaxle",
+    "Name": "Double Axle / Power Wheels",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1991.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dblaxle.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_enforce",
+    "Name": "Enforce",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1988.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select enforce.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_galastrm",
+    "Name": "Galactic Storm",
+    "Hardware": "Taito Galactic Storm",
+    "Description": "Released on Taito Galactic Storm in 1992.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select galastrm.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_groundfx",
+    "Name": "Ground Effects / Super Ground Effects",
+    "Hardware": "Taito Ground Effects",
+    "Description": "Released on Taito Ground Effects in 1992.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select groundfx.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_gunbustr",
+    "Name": "Gunbuster",
+    "Hardware": "Taito Gunbuster",
+    "Description": "Released on Taito Gunbuster in 1992.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select gunbustr.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_nightstr",
+    "Name": "Night Striker",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1989.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select nightstr.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_ninjaw",
+    "Name": "The Ninja Warriors",
+    "Hardware": "Taito Triple Screen",
+    "Description": "Released on Taito Triple Screen in 1987.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select ninjaw.zip. The cabinet has 3 monitors; they are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_othunder",
+    "Name": "Operation Thunderbolt",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1988.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select othunder.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_racingb",
+    "Name": "Racing Beat",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1991.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select racingb.zip. Linkable board. Online play links two complete cabinets."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_sci",
+    "Name": "Special Criminal Investigation",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1989.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sci.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_spacegun",
+    "Name": "Space Gun",
+    "Hardware": "Taito Z",
+    "Description": "Released on Taito Z in 1990.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select spacegun.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_superchs",
+    "Name": "Super Chase - Criminal Termination",
+    "Hardware": "Taito Super Chase",
+    "Description": "Released on Taito Super Chase in 1992.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select superchs.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_topspeed",
+    "Name": "Top Speed / Full Throttle",
+    "Hardware": "Taito Top Speed",
+    "Description": "Released on Taito Top Speed in 1987.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select topspeed.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_undrfire",
+    "Name": "Under Fire",
+    "Hardware": "Taito Under Fire",
+    "Description": "Released on Taito Under Fire in 1993.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select undrfire.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "taitoz_warriorb",
+    "Name": "Warrior Blade - Rastan Saga Episode III",
+    "Hardware": "Taito Dual Screen",
+    "Description": "Released on Taito Dual Screen in 1991.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select warriorb.zip. The cabinet has 2 monitors; they are shown side by side."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tekno3do_md23do",
+    "Name": "Mad Dog II: The Lost Gold",
+    "Hardware": "American Laser Games 3DO",
+    "Description": "Released on American Laser Games 3DO in 199?.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/tekno3do_md23do.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (mad dog ii.chd) and ALG 3DO BIOS ROM set (alg3do.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tekno3do_orbatak",
+    "Name": "Orbatak (prototype)",
+    "Hardware": "American Laser Games 3DO",
+    "Description": "Released on American Laser Games 3DO in 1995.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/tekno3do_orbatak.png",
+    "Genre": "Action",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (orbatak.chd) and ALG 3DO BIOS ROM set (alg3do.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tekno3do_sht3do",
+    "Name": "Shootout at Old Tucson",
+    "Hardware": "American Laser Games 3DO",
+    "Description": "Released on American Laser Games 3DO in 1994.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/tekno3do_sht3do.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (shootout at old tucson.chd) and ALG 3DO BIOS ROM set (alg3do.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_agro",
+    "Name": "Agro",
+    "Hardware": "PC-based (DOS32)",
+    "Description": "Released on PC-based (DOS32).",
+    "IconUrl": "",
+    "Genre": "Redemption",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select agro.chd."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_arctthnd",
+    "Name": "Arctic Thunder",
+    "Hardware": "Midway Graphite",
+    "Description": "Released on Midway Graphite in 2001.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select arctthnd.chd. On first launch, open the operator menu and run Calibrate Feedback."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_calchase",
+    "Name": "California Chase",
+    "Hardware": "PC-based (DOS32)",
+    "Description": "Released on PC-based (DOS32) in 1999.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select calchase.chd."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_dactyl",
+    "Name": "Dactyl Nightmare",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select DAC.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_dactyl2",
+    "Name": "Dactyl Nightmare 2",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select DN2.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_eggsplc",
+    "Name": "Eggs Playing Chicken",
+    "Hardware": "PC-based (DOS32)",
+    "Description": "Released on PC-based (DOS32) in 2002.",
+    "IconUrl": "",
+    "Genre": "Redemption",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select eggsplc.chd."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_funkball",
+    "Name": "Funky Ball",
+    "Hardware": "dgPIX PC-based",
+    "Description": "Released on dgPIX PC-based in 1998.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select funkball.zip. Sound requires the flash.u3 ROM."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_ghosttrn",
+    "Name": "Ghost Train",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select GHOST.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_hostinv",
+    "Name": "Host Invaders",
+    "Hardware": "PC-based (DOS32)",
+    "Description": "Released on PC-based (DOS32) in 1998.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hostinv.chd."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_hydro",
+    "Name": "Hydro Thunder (1.01b)",
+    "Hardware": "Midway Quicksilver II",
+    "Description": "Released on Midway Quicksilver II in 1999.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hydro.chd or hydro_101b.chd. Linked cabinets must use the same Hydro Thunder version."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_hydro100d",
+    "Name": "Hydro Thunder (1.00d)",
+    "Hardware": "Midway Quicksilver II",
+    "Description": "Released on Midway Quicksilver II in 1999.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select hydro_100d.chd. Linked cabinets must use the same Hydro Thunder version."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_missilevr",
+    "Name": "Missile Command VR",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select MISS.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_offrthnd",
+    "Name": "Offroad Thunder",
+    "Hardware": "Midway Quicksilver II",
+    "Description": "Released on Midway Quicksilver II in 2000.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select offrthnd.chd."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_olinshot",
+    "Name": "Olin Shotgun Experience",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select GUN.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_pacmanvr",
+    "Name": "Pac-Man VR",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select PAC.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_pearl",
+    "Name": "Pearl",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select PEARL.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_pf2012",
+    "Name": "Psychic Force 2012",
+    "Hardware": "Taito Wolf System",
+    "Description": "Released on Taito Wolf System in 1998.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select pf2012.zip. Sound requires the Taito Zoom sound ROMs."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_savquest",
+    "Name": "Savage Quest",
+    "Hardware": "Interactive Light PC-based",
+    "Description": "Released on Interactive Light PC-based in 1999.",
+    "IconUrl": "",
+    "Genre": "Action",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select savquest.chd."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_shootloot",
+    "Name": "Shoot for Loot",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select SFL.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_totalrecoil",
+    "Name": "Total Recoil",
+    "Hardware": "Virtuality SU3000",
+    "Description": "Released on Virtuality SU3000.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select GUN.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_uarctict",
+    "Name": "Ultimate Arctic Thunder",
+    "Hardware": "Midway Graphite",
+    "Description": "Released on Midway Graphite in 2004.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select uarctict.chd."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_vrboxing",
+    "Name": "Virtuality Boxing",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select BOX.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_xtom3d",
+    "Name": "X Tom 3D",
+    "Hardware": "PC-based (Voodoo Banshee)",
+    "Description": "Released on PC-based (Voodoo Banshee) in 1999.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select xtom3d.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_zeneca",
+    "Name": "Zeneca Virtual Migraine",
+    "Hardware": "Virtuality SU3000",
+    "Description": "Released on Virtuality SU3000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select Z.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_zerohour",
+    "Name": "Zero Hour",
+    "Hardware": "Virtuality SU3000",
+    "Description": "Released on Virtuality SU3000.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select ZERO.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_zomig",
+    "Name": "Zeneca Virtual Migraine (Zomig advert)",
+    "Hardware": "Virtuality SU3000",
+    "Description": "Released on Virtuality SU3000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select Z.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknodos_zonehunt",
+    "Name": "Zone Hunter",
+    "Hardware": "Virtuality SU2000",
+    "Description": "Released on Virtuality SU2000.",
+    "IconUrl": "",
+    "Genre": "VR",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select ZONE.EXE."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_bbh",
+    "Name": "Big Buck Hunter",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2000.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_bbh.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (bbh_v1.00.14.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_bbh2sp",
+    "Name": "Big Buck Hunter II - Sportsman's Paradise",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2004.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_bbh2sp.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (bbh2sp_v2.02.11.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_bbhcotw",
+    "Name": "Big Buck Hunter Call of the Wild",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2006.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_bbhcotw.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (bbhcotw_v3.02.05_cf.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_bbhsc",
+    "Name": "Big Buck Hunter - Shooter's Challenge",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2002.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_bbhsc.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (bbhsc_v1.60.01.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_carnking",
+    "Name": "Carnival King",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2002.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_carnking.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (carnival_king_v_1.00.11.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_gtfore01",
+    "Name": "Golden Tee Fore!",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2000.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_gtfore01.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (golf_fore_v1.00.25.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_gtfore02",
+    "Name": "Golden Tee Fore! 2002",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2001.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_gtfore02.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (golf_fore_2002_v2.01.06.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_gtfore03",
+    "Name": "Golden Tee Fore! 2003",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2002.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_gtfore03.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (golf_fore_2003_v3.00.10.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_gtfore04",
+    "Name": "Golden Tee Fore! 2004",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2003.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_gtfore04.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (golf_fore_2004_v4.00.08.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_gtfore05",
+    "Name": "Golden Tee Fore! 2005",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2004.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_gtfore05.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (golf_fore_2005_v5.01.06.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_gtfore06",
+    "Name": "Golden Tee Fore! 2006 Complete",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 2005.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_gtfore06.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (golf_fore_complete_v6.00.01.chd) and Eagle BIOS ROM set (iteagle.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknoeagle_virtpool",
+    "Name": "Virtual Pool",
+    "Hardware": "Incredible Technologies Eagle",
+    "Description": "Released on Incredible Technologies Eagle in 1998.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/teknoeagle_virtpool.png",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied CHD (virtualpool.chd) and MAME ROM set (virtpool.zip) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknofl_finalapr",
+    "Name": "Final Lap R (Rev. B)",
+    "Hardware": "Namco System FL",
+    "Description": "Released on Namco System FL.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Merged MAME ROM ZIP and namcoc75.zip required. Links up to 8 cabinets over LAN or TPOnline."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknofl_finalapr1",
+    "Name": "Final Lap R",
+    "Hardware": "Namco System FL",
+    "Description": "Released on Namco System FL.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Merged MAME ROM ZIP and namcoc75.zip required. Links up to 8 cabinets over LAN or TPOnline."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknofl_finalaprj",
+    "Name": "Final Lap R (Japan Rev. C)",
+    "Hardware": "Namco System FL",
+    "Description": "Released on Namco System FL.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Merged MAME ROM ZIP and namcoc75.zip required. Links up to 8 cabinets over LAN or TPOnline."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknofl_finalaprj1",
+    "Name": "Final Lap R (Japan Rev. B)",
+    "Hardware": "Namco System FL",
+    "Description": "Released on Namco System FL.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Merged MAME ROM ZIP and namcoc75.zip required. Links up to 8 cabinets over LAN or TPOnline."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknofl_speedrcr",
+    "Name": "Speed Racer",
+    "Hardware": "Namco System FL",
+    "Description": "Released on Namco System FL.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Merged MAME ROM ZIP and namcoc75.zip required. Links up to 4 cabinets over LAN or TPOnline."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknog4_atvtrack",
+    "Name": "ATV Track (set 1)",
+    "Hardware": "Gaelco G4",
+    "Description": "Released on Gaelco G4 in 2002.",
+    "IconUrl": "",
+    "Genre": "Driving / Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select atvtrack.zip. Select the exact set in Game Revision. Cabinet Link connects two PCs over LAN."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknog4_atvtracka",
+    "Name": "ATV Track (set 2)",
+    "Hardware": "Gaelco G4",
+    "Description": "Released on Gaelco G4 in 2002.",
+    "IconUrl": "",
+    "Genre": "Driving / Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select atvtracka.zip or the merged atvtrack.zip. Select the exact set in Game Revision. Cabinet Link connects two PCs over LAN."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknog4_gfootbal",
+    "Name": "Gaelco Football",
+    "Hardware": "Gaelco G4",
+    "Description": "Released on Gaelco G4 in 2002.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select gfootbal.zip. Select the exact set in Game Revision. Two players share one cabinet."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknog4_smashdrv",
+    "Name": "Smashing Drive (World)",
+    "Hardware": "Gaelco G4",
+    "Description": "Released on Gaelco G4 in 2000.",
+    "IconUrl": "",
+    "Genre": "Driving / Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select smashdrv.zip. Select the exact set in Game Revision. Cabinet Link connects two PCs over LAN."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknog4_smashdrvb",
+    "Name": "Smashing Drive (UK)",
+    "Hardware": "Gaelco G4",
+    "Description": "Released on Gaelco G4 in 2000.",
+    "IconUrl": "",
+    "Genre": "Driving / Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select smashdrvb.zip or the merged smashdrv.zip. Select the exact set in Game Revision. Cabinet Link connects two PCs over LAN."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknog4_smashdrvs",
+    "Name": "Smashing Drive (Spain / Portugal)",
+    "Hardware": "Gaelco G4",
+    "Description": "Released on Gaelco G4 in 2000.",
+    "IconUrl": "",
+    "Genre": "Driving / Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select smashdrvs.zip or the merged smashdrv.zip. Select the exact set in Game Revision. Cabinet Link connects two PCs over LAN."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknorender0_crysking",
+    "Name": "The Crystal of Kings",
+    "Hardware": "Brezzasoft Crystal System",
+    "Description": "Released on Brezzasoft Crystal System in 2001.",
+    "IconUrl": "",
+    "Genre": "Action",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select crysking.zip. crysbios.zip must be in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknorender0_donghaer",
+    "Name": "Donggul Donggul Haerong",
+    "Hardware": "Brezzasoft Crystal System",
+    "Description": "Released on Brezzasoft Crystal System in 2001.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select donghaer.zip. crysbios.zip must be in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknorender0_evosocc",
+    "Name": "Evolution Soccer",
+    "Hardware": "Brezzasoft Crystal System",
+    "Description": "Released on Brezzasoft Crystal System in 2001.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select evosocc.zip. crysbios.zip must be in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknorender0_maldaiza",
+    "Name": "Maldaliza",
+    "Hardware": "Brezzasoft Crystal System",
+    "Description": "Released on Brezzasoft Crystal System in 2002.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select maldaiza.zip. crysbios.zip must be in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknorender0_officeye",
+    "Name": "Office Yeoin Cheonha (version 1.2)",
+    "Hardware": "Brezzasoft Crystal System",
+    "Description": "Released on Brezzasoft Crystal System in 2001.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select officeye.zip. It carries its own BIOS, so crysbios.zip is not needed."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknorender0_psattack",
+    "Name": "P's Attack",
+    "Hardware": "MagicEyes VRender0+",
+    "Description": "Released on MagicEyes VRender0+ in 2004.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select psattack.zip. psattack.chd is the Game CHD; when it is empty, psattack\\psattack.chd beside the ZIP is used."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknorender0_topbladv",
+    "Name": "Top Blade V",
+    "Hardware": "Brezzasoft Crystal System",
+    "Description": "Released on Brezzasoft Crystal System in 2003.",
+    "IconUrl": "",
+    "Genre": "Action",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select topbladv.zip. crysbios.zip must be in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknorender0_urachamu",
+    "Name": "Urachacha Mudaeri (Korea)",
+    "Hardware": "Brezzasoft Crystal System",
+    "Description": "Released on Brezzasoft Crystal System in 2002.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select urachamu.zip. crysbios.zip must be in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "teknorender0_wulybuly",
+    "Name": "Wully Bully",
+    "Hardware": "Brezzasoft Crystal System",
+    "Description": "Released on Brezzasoft Crystal System in 200?.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select wulybuly.zip. crysbios.zip must be in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_dangcurv",
+    "Name": "Dangerous Curves (Ver 2.9 O)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1995.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dangcurv.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_dangcurvj",
+    "Name": "Dangerous Curves (Ver 2.2 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1995.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dangcurv.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_dendego",
+    "Name": "Densha de GO! (Ver 2.3 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1996.",
+    "IconUrl": "",
+    "Genre": "Simulation",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dendego.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_dendego2",
+    "Name": "Densha de GO! 2 Kousoku-hen (Ver 2.5 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1998.",
+    "IconUrl": "",
+    "Genre": "Simulation",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dendego2.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_dendego23k",
+    "Name": "Densha de GO! 2 Kousoku-hen 3000-bandai (Ver 2.20 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1998.",
+    "IconUrl": "",
+    "Genre": "Simulation",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dendego2.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_dendegoa",
+    "Name": "Densha de GO! (Ver 2.2 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1996.",
+    "IconUrl": "",
+    "Genre": "Simulation",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dendego.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_dendegox",
+    "Name": "Densha de GO! EX (Ver 2.4 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1996.",
+    "IconUrl": "",
+    "Genre": "Simulation",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select dendego.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_landgear",
+    "Name": "Landing Gear (Ver 4.2 O)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1995.",
+    "IconUrl": "",
+    "Genre": "Simulation",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select landgear.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_landgeara",
+    "Name": "Landing Gear (Ver 3.1 O)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1995.",
+    "IconUrl": "",
+    "Genre": "Simulation",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select landgear.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_landgearj",
+    "Name": "Landing Gear (Ver 4.2 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1995.",
+    "IconUrl": "",
+    "Genre": "Simulation",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select landgear.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_landgearja",
+    "Name": "Landing Gear (Ver 3.0 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1995.",
+    "IconUrl": "",
+    "Genre": "Simulation",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select landgear.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_sidebs",
+    "Name": "Side by Side (Ver 3.0 OK)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1996.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sidebs.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_sidebs2",
+    "Name": "Side by Side 2 (Ver 2.6 OK)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1997.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sidebs2.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_sidebs2j",
+    "Name": "Side by Side 2 Evoluzione RR (Ver 3.1 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1997.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sidebs2.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_sidebs2ja",
+    "Name": "Side by Side 2 Evoluzione (Ver 2.4 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1997.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sidebs2.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_sidebs2u",
+    "Name": "Side by Side 2 (Ver 2.6 A)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1997.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sidebs2.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_sidebsj",
+    "Name": "Side by Side (Ver 2.7 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1996.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sidebs.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_sidebsja",
+    "Name": "Side by Side (Ver 2.6 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1996.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sidebs.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "tjc_sidebsjb",
+    "Name": "Side by Side (Ver 2.5 J)",
+    "Hardware": "Taito JC",
+    "Description": "Released on Taito JC in 1996.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select sidebs.zip from your Taito JC ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "WMMT4",
+    "Name": "Wangan Midnight Maximum Tune 4",
+    "Hardware": "Namco ES1",
+    "Description": "Released on Namco ES1 in 2011.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/WMMT4.png",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "zoofari",
+    "Name": "Zoofari",
+    "Hardware": "ICE / Play Mechanix VP50",
+    "Description": "Released on ICE / Play Mechanix VP50 in 2006.",
+    "IconUrl": "https://raw.githubusercontent.com/teknogods/TeknoParrotUIThumbnails/master/Icons/zoofari.png",
+    "Genre": "Shooter",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "User-supplied MAME ROM (zoofari.zip) and CHD (zoofari.chd) required."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "zr107_jetwave",
+    "Name": "Jet Wave",
+    "Hardware": "Konami ZR107 (GN678)",
+    "Description": "Released on Konami ZR107 (GN678) in 1996.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select jetwave.zip. No force feedback."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "zr107_midnrun",
+    "Name": "Midnight Run: Road Fighter 2",
+    "Hardware": "Konami ZR107",
+    "Description": "Released on Konami ZR107 in 1995.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select midnrun.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
+  },
+  {
+    "Id": "zr107_windheat",
+    "Name": "Winding Heat",
+    "Hardware": "Konami ZR107",
+    "Description": "Released on Konami ZR107 in 1996.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 4,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 0,
+    "AmdSupport": 0,
+    "IntelSupport": 0,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select windheat.zip."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 0,
+    "DevOnly": false
   }
 ]
