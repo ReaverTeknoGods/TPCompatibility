@@ -2842,7 +2842,7 @@
     "CommonIssues": [],
     "FeaturesNotEmulated": [],
     "OverallStatus": 0,
-    "DevOnly": true
+    "DevOnly": false
   },
   {
     "Id": "fateulc",
