@@ -125,6 +125,17 @@
                                     <th scope="col" class="sortable" data-sort="name">
                                         <i class="bi bi-sort-alpha-down me-1"></i>Name
                                     </th>
+                                    <th scope="col" class="sortable" data-sort="date">
+                                        <button type="button" class="btn p-0 text-white fw-bold text-nowrap">
+                                            <i class="bi bi-arrow-down-up me-1" aria-hidden="true"></i>Supported since
+                                        </button>
+                                    </th>
+                                    <th scope="col">Citizenship</th>
+                                    <th scope="col" class="sortable" data-sort="tponline">
+                                        <button type="button" class="btn p-0 text-white fw-bold text-nowrap">
+                                            <i class="bi bi-arrow-down-up me-1" aria-hidden="true"></i>TPOnline
+                                        </button>
+                                    </th>
                                     <th scope="col" class="sortable" data-sort="status">
                                         <i class="bi bi-sort-alpha-down me-1"></i>Status
                                     </th>
@@ -139,7 +150,7 @@
                             <tbody id="gameTableBody">
                                 <!-- Games will be loaded here -->
                                 <tr>
-                                    <td colspan="5" class="text-center py-4">No data loaded yet</td>
+                                    <td colspan="8" class="text-center py-4">No data loaded yet</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -208,6 +219,14 @@
                             <div class="mb-3">
                                 <h6>Genre</h6>
                                 <p id="detailGenre">Unknown genre</p>
+                            </div>
+                            <div class="mb-3">
+                                <h6>Supported since</h6>
+                                <p id="detailSupportDate"></p>
+                                <h6>Citizenship</h6>
+                                <p id="detailCitizenship"></p>
+                                <h6>TPOnline</h6>
+                                <p id="detailTPOnline"></p>
                             </div>
                             
                             <div class="mb-3" id="detailSetupSection">
@@ -375,10 +394,25 @@
             processGameData(sampleData);
         });
         
+        function supportDate(value) {
+            if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value) || value.startsWith('0000-')) return null;
+            const date = new Date(value);
+            return Number.isFinite(+date) && date.toISOString().slice(0, 10) === value ? value : null;
+        }
+
+        function citizenship(game) {
+            return game.IsPatreon === true ? 'Required' : game.IsPatreon === false ? 'Not required' : 'Unknown';
+        }
+
+        function tpOnline(game) {
+            return game.HasTpoSupport === true ? 'Yes' : game.HasTpoSupport === false ? 'No' : 'Unknown';
+        }
+
         // Process game data and show game list
         function processGameData(jsonData) {
             // Remove any invalid entries
             allGames = jsonData.filter(game => game.Id && game.Name);
+            allGames.forEach(game => { game.SupportDate = supportDate(game.SupportDate); });
             
             // If no valid games found
             if (allGames.length === 0) {
@@ -393,8 +427,6 @@
             document.getElementById('jsonUpload').style.display = 'none';
             document.getElementById('gameList').style.display = 'block';
             
-            // Render the game table
-            renderGameTable();
         }
         
         // Render the game table with current data
@@ -419,6 +451,9 @@
                         </div>
                     </td>
                     <td class="align-middle fw-medium">${game.Name || 'Unknown Game'}</td>
+                    <td class="align-middle text-nowrap">${game.SupportDate || 'Unknown'}</td>
+                    <td class="align-middle">${citizenship(game)}</td>
+                    <td class="align-middle">${tpOnline(game)}</td>
                     <td class="align-middle" data-value="${game.OverallStatus}">
                         <span class="${status.iconClass.split(' ')[1]}">
                             <i class="bi ${status.iconClass.split(' ')[0]} me-1"></i>
@@ -457,6 +492,9 @@
             document.getElementById('detailDescription').textContent = game.Description || 'No description available.';
             document.getElementById('detailHardware').textContent = game.Hardware || 'Unknown hardware';
             document.getElementById('detailGenre').textContent = game.Genre || 'Unknown genre';
+            document.getElementById('detailSupportDate').textContent = game.SupportDate || 'Unknown';
+            document.getElementById('detailCitizenship').textContent = citizenship(game);
+            document.getElementById('detailTPOnline').textContent = tpOnline(game);
             
             // Set status badges
             const overallStatus = statusMap[game.OverallStatus] || statusMap[4];
@@ -572,6 +610,20 @@
                         valA = a.OverallStatus || 4;
                         valB = b.OverallStatus || 4;
                         break;
+                    case 'date':
+                        valA = a.SupportDate;
+                        valB = b.SupportDate;
+                        if (valA === valB) return 0;
+                        if (!valA) return 1;
+                        if (!valB) return -1;
+                        break;
+                    case 'tponline':
+                        valA = tpOnline(a);
+                        valB = tpOnline(b);
+                        if (valA === valB) return 0;
+                        if (valA === 'Unknown') return 1;
+                        if (valB === 'Unknown') return -1;
+                        break;
                     case 'genre':
                         valA = (a.Genre || '').toLowerCase();
                         valB = (b.Genre || '').toLowerCase();
@@ -591,7 +643,15 @@
             });
             
             currentSort = { column, ascending };
+            document.querySelectorAll('th[data-sort="date"], th[data-sort="tponline"]').forEach(header => {
+                const active = column === header.dataset.sort;
+                header.setAttribute('aria-sort', active ? (ascending ? 'ascending' : 'descending') : 'none');
+                header.querySelector('i').className = 'bi me-1 ' + (active
+                    ? (ascending ? 'bi-arrow-up' : 'bi-arrow-down') : 'bi-arrow-down-up');
+            });
             renderGameTable();
+            const search = document.getElementById('searchGames');
+            if (search.value) search.dispatchEvent(new Event('input'));
         }
         
         // Initialize the page
@@ -602,7 +662,7 @@
                 const rows = document.getElementById('gameTableBody').getElementsByTagName('tr');
                 
                 for (let i = 0; i < rows.length; i++) {
-                    const rowText = rows[i].textContent.toLowerCase();
+                    const rowText = `${rows[i].textContent} TPOnline ${tpOnline(allGames[i])}`.toLowerCase();
                     rows[i].style.display = rowText.includes(value) ? '' : 'none';
                 }
             });
@@ -611,7 +671,8 @@
             document.querySelectorAll('th.sortable').forEach(th => {
                 th.addEventListener('click', function() {
                     const column = this.getAttribute('data-sort');
-                    const ascending = currentSort.column === column ? !currentSort.ascending : true;
+                    const ascending = currentSort.column === column ? !currentSort.ascending
+                        : column !== 'date' && column !== 'tponline';
                     sortGames(column, ascending);
                     
                     // Update sort indicators
