@@ -59991,6 +59991,33 @@
     "DevOnly": false
   },
   {
+    "Id": "powsled",
+    "Name": "Power Sled (Slave, Revision A)",
+    "Hardware": "SEGA Model 2",
+    "Description": "Released on SEGA Model 2 in 1996.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 2,
+    "MultiplayerDetails": "Linked cabinets use a main controller and a relay satellite.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [
+      {
+        "Category": "Game",
+        "Details": "On Android and Linux, launching the ride starts the main controller and relay satellite automatically.",
+        "BulletPoints": []
+      }
+    ],
+    "CommonIssues": [],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": "2026-12-11",
+    "IsPatreon": false,
+    "HasTpoSupport": false,
+    "DevOnly": false
+  },
+  {
     "Id": "rascot2",
     "Name": "Royal Ascot II",
     "Hardware": "SEGA Model 2",
