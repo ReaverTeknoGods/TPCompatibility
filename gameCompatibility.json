@@ -67103,6 +67103,58 @@
     "DevOnly": false
   },
   {
+    "Id": "ki_kinst",
+    "Name": "Killer Instinct",
+    "Hardware": "Rare / Midway Killer Instinct",
+    "Description": "Released on Rare / Midway Killer Instinct in 1994.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged kinst.zip archive. Keep kinst/kinst.chd under the same ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "ki_kinst2",
+    "Name": "Killer Instinct 2",
+    "Hardware": "Rare / Midway Killer Instinct",
+    "Description": "Released on Rare / Midway Killer Instinct in 1996.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged kinst2.zip archive. Keep kinst2/kinst2.chd under the same ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
     "Id": "xunit_revx",
     "Name": "Revolution X",
     "Hardware": "Midway X-Unit",
