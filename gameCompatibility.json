@@ -67129,6 +67129,240 @@
     "DevOnly": false
   },
   {
+    "Id": "yunit_hiimpact",
+    "Name": "High Impact Football",
+    "Hardware": "Midway Y-Unit",
+    "Description": "Released on Midway Y-Unit in 1990.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged hiimpact.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "yunit_mkla4",
+    "Name": "Mortal Kombat (Y-Unit)",
+    "Hardware": "Midway Y-Unit",
+    "Description": "Released on Midway Y-Unit in 1992.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged mk.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "yunit_narc",
+    "Name": "NARC",
+    "Hardware": "Midway Z-Unit",
+    "Description": "Released on Midway Z-Unit in 1988.",
+    "IconUrl": "",
+    "Genre": "Action",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged narc.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "yunit_shimpact",
+    "Name": "Super High Impact",
+    "Hardware": "Midway Y-Unit",
+    "Description": "Released on Midway Y-Unit in 1991.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged shimpact.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "yunit_smashtv",
+    "Name": "Smash T.V.",
+    "Hardware": "Midway Y-Unit",
+    "Description": "Released on Midway Y-Unit in 1990.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged smashtv.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "yunit_strkforc",
+    "Name": "Strike Force",
+    "Hardware": "Midway Y-Unit",
+    "Description": "Released on Midway Y-Unit in 1991.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged strkforc.zip archive. Choose Saurian Front in Game Revision."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "yunit_term2",
+    "Name": "Terminator 2: Judgment Day",
+    "Hardware": "Midway Y-Unit",
+    "Description": "Released on Midway Y-Unit in 1991.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged term2.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "yunit_totcarn",
+    "Name": "Total Carnage",
+    "Hardware": "Midway Y-Unit",
+    "Description": "Released on Midway Y-Unit in 1992.",
+    "IconUrl": "",
+    "Genre": "Shooter",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged totcarn.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "yunit_trog",
+    "Name": "Trog",
+    "Hardware": "Midway Y-Unit",
+    "Description": "Released on Midway Y-Unit in 1990.",
+    "IconUrl": "",
+    "Genre": "Action",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged trog.zip archive. Choose Maze in Game Revision."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
     "Id": "zr107_jetwave",
     "Name": "Jet Wave",
     "Hardware": "Konami ZR107 (GN678)",
