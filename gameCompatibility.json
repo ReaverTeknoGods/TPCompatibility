@@ -41362,7 +41362,7 @@
     "OverallStatus": 0,
     "SupportDate": "2026-10-05",
     "IsPatreon": false,
-    "HasTpoSupport": false,
+    "HasTpoSupport": true,
     "DevOnly": false
   },
   {
@@ -59373,7 +59373,7 @@
     "FeaturesNotEmulated": [],
     "OverallStatus": 0,
     "SupportDate": "2026-12-02",
-    "IsPatreon": true,
+    "IsPatreon": false,
     "HasTpoSupport": true,
     "DevOnly": false
   },
@@ -67145,6 +67145,786 @@
       {
         "Question": "General Issues",
         "Answer": "Select the merged kinst2.zip archive. Keep kinst2/kinst2.chd under the same ROM folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_asterix",
+    "Name": "Asterix",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1992.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged asterix.zip archive. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_bucky",
+    "Name": "Bucky O'Hare",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1992.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 or 4 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged bucky.zip archive. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_crzcross",
+    "Name": "Crazy Cross",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1994.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged crzcross.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_daiskiss",
+    "Name": "Daisu-Kiss",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged daiskiss.zip archive. Keep konamigx.zip in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_dbz",
+    "Name": "Dragon Ball Z",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1993.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged dbz.zip archive. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_dbz2",
+    "Name": "Dragon Ball Z 2 - Super Battle",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1994.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged dbz2.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_dragoona",
+    "Name": "Dragoon Might",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged dragoona.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_fantjour",
+    "Name": "Fantastic Journey",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1994.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged fantjour.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_gijoe",
+    "Name": "G.I. Joe",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1992.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 or 4 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged gijoe.zip archive. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_le2",
+    "Name": "Lethal Enforcers II: Gun Fighters",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1994.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged le2.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_lethalen",
+    "Name": "Lethal Enforcers",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1992.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged lethalen.zip archive. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_moomesa",
+    "Name": "Wild West C.O.W.-Boys of Moo Mesa",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1992.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 or 4 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged moomesa.zip archive. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_opengolf",
+    "Name": "Konami's Open Golf Championship",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1994.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 or 4 players in Konami's Open Golf Championship and 2 players in Golfing Greats 2.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged opengolf.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_rungun",
+    "Name": "Run and Gun",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1993.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 or 4 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged rungun.zip archive. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_rungun2",
+    "Name": "Run and Gun 2",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 or 4 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged rungun2.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_rushhero",
+    "Name": "Rushing Heroes",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 or 4 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged rushhero.zip archive. Keep konamigx.zip in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_salmndr2",
+    "Name": "Salamander 2",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged salmndr2.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_sexyparo",
+    "Name": "Sexy Parodius",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged sexyparo.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_soccerss",
+    "Name": "Soccer Superstars",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1994.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 or 4 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged soccerss.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_tbyahhoo",
+    "Name": "Twin Bee Yahhoo!",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged tbyahhoo.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_tkmmpzdm",
+    "Name": "Tokimeki Memorial Taisen Puzzle-dama",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1995.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged tkmmpzdm.zip archive. Keep konamigx.zip in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_tokkae",
+    "Name": "Taisen Tokkae-dama",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged tokkae.zip archive. Keep konamigx.zip in the same folder."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_vsnetscr",
+    "Name": "Versus Net Soccer",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1996.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 or 4 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged vsnetscr.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_winspike",
+    "Name": "Winning Spike",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1997.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged winspike.zip archive. Keep konamigx.zip in the same folder. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "rungun_xexex",
+    "Name": "Xexex",
+    "Hardware": "TeknoRunGun",
+    "Description": "Released in 1991.",
+    "IconUrl": "",
+    "Genre": "Arcade",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": "TPOnline supports 2 players.",
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged xexex.zip archive. Choose the game revision in Game Settings."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "tunit_jdreddp",
+    "Name": "Judge Dredd",
+    "Hardware": "Midway T-Unit",
+    "Description": "Released on Midway T-Unit in 1993.",
+    "IconUrl": "",
+    "Genre": "Action",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged jdreddp.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "tunit_mk",
+    "Name": "Mortal Kombat",
+    "Hardware": "Midway T-Unit",
+    "Description": "Released on Midway T-Unit in 1992.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged mk.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "tunit_mk2",
+    "Name": "Mortal Kombat II",
+    "Hardware": "Midway T-Unit",
+    "Description": "Released on Midway T-Unit in 1993.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged mk2.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "tunit_nbajam",
+    "Name": "NBA Jam",
+    "Hardware": "Midway T-Unit",
+    "Description": "Released on Midway T-Unit in 1993.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged nbajam.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "tunit_nbajamte",
+    "Name": "NBA Jam Tournament Edition",
+    "Hardware": "Midway T-Unit",
+    "Description": "Released on Midway T-Unit in 1994.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged nbajamte.zip archive."
       }
     ],
     "FeaturesNotEmulated": [],
