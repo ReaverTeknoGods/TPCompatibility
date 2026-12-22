@@ -67103,6 +67103,32 @@
     "DevOnly": false
   },
   {
+    "Id": "h1_coolridr",
+    "Name": "Cool Riders",
+    "Hardware": "Sega H1",
+    "Description": "Released on Sega H1 in 1995.",
+    "IconUrl": "",
+    "Genre": "Racing",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select coolridr.zip for the two-seat cabinet."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
     "Id": "ki_kinst",
     "Name": "Killer Instinct",
     "Hardware": "Rare / Midway Killer Instinct",
@@ -67925,6 +67951,188 @@
       {
         "Question": "General Issues",
         "Answer": "Select the merged nbajamte.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "wunit_mk3",
+    "Name": "Mortal Kombat 3",
+    "Hardware": "Midway Wolf Unit",
+    "Description": "Released on Midway Wolf Unit in 1994.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged mk3.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "wunit_nbahangt",
+    "Name": "NBA Hangtime",
+    "Hardware": "Midway Wolf Unit",
+    "Description": "Released on Midway Wolf Unit in 1996.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged nbahangt.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "wunit_nbamht",
+    "Name": "NBA Maximum Hangtime",
+    "Hardware": "Midway Wolf Unit",
+    "Description": "Released on Midway Wolf Unit in 1996.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged nbahangt.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "wunit_openice",
+    "Name": "2 On 2 Open Ice Challenge",
+    "Hardware": "Midway Wolf Unit",
+    "Description": "Released on Midway Wolf Unit in 1995.",
+    "IconUrl": "",
+    "Genre": "Sports",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged openice.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "wunit_rmpgwt",
+    "Name": "Rampage: World Tour",
+    "Hardware": "Midway Wolf Unit",
+    "Description": "Released on Midway Wolf Unit in 1997.",
+    "IconUrl": "",
+    "Genre": "Action",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged rmpgwt.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "wunit_umk3",
+    "Name": "Ultimate Mortal Kombat 3",
+    "Hardware": "Midway Wolf Unit",
+    "Description": "Released on Midway Wolf Unit in 1994.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged umk3.zip archive."
+      }
+    ],
+    "FeaturesNotEmulated": [],
+    "OverallStatus": 4,
+    "SupportDate": null,
+    "IsPatreon": false,
+    "HasTpoSupport": true,
+    "DevOnly": false
+  },
+  {
+    "Id": "wunit_wwfmania",
+    "Name": "WWF: Wrestlemania",
+    "Hardware": "Midway Wolf Unit",
+    "Description": "Released on Midway Wolf Unit in 1995.",
+    "IconUrl": "",
+    "Genre": "Fighting",
+    "MultiplayerType": 3,
+    "MultiplayerDetails": null,
+    "NvidiaSupport": 4,
+    "AmdSupport": 4,
+    "IntelSupport": 4,
+    "SetupDetails": [],
+    "CommonIssues": [
+      {
+        "Question": "General Issues",
+        "Answer": "Select the merged wwfmania.zip archive."
       }
     ],
     "FeaturesNotEmulated": [],
